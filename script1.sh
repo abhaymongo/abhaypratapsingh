@@ -1,6 +1,6 @@
 #!/bin/bash
 # Script 1: System Identity Report
-# Author: Jay Chaturvedi | Course: Open Source Software
+# Author: Abhay Pratap Singh | Course: Open Source Software
 
 # --- Variables ---
 STUDENT_NAME="Abhay"
